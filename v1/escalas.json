@@ -1,0 +1,283 @@
+{
+  "version": 1,
+  "actualizado": "2026-12-24",
+  "antiguedadPorcentaje": "1",
+  "antiguedadDesde": "2020-09-01",
+  "zonaDesfavorablePorcentaje": "31",
+  "escalas": [
+    {
+      "mes": "2026-08",
+      "fuente": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/425000-429999/429627/res6-1.pdf",
+      "categorias": {
+        "supervisor": {
+          "conRetiro": {
+            "hora": "4523.11",
+            "mes": "564246.70"
+          },
+          "sinRetiro": {
+            "hora": "4920.89",
+            "mes": "624313.90"
+          }
+        },
+        "especificas": {
+          "conRetiro": {
+            "hora": "4303.50",
+            "mes": "526829.56"
+          },
+          "sinRetiro": {
+            "hora": "4684.53",
+            "mes": "582283.26"
+          }
+        },
+        "caseros": {
+          "sinRetiro": {
+            "hora": "4072.38",
+            "mes": "514903.51"
+          }
+        },
+        "cuidado": {
+          "conRetiro": {
+            "hora": "4072.38",
+            "mes": "514903.51"
+          },
+          "sinRetiro": {
+            "hora": "4520.15",
+            "mes": "569593.41"
+          }
+        },
+        "generales": {
+          "conRetiro": {
+            "hora": "3804.66",
+            "mes": "466756.24"
+          },
+          "sinRetiro": {
+            "hora": "4072.38",
+            "mes": "514903.51"
+          }
+        }
+      },
+      "bono": [
+        {
+          "desdeHoras": 0,
+          "monto": "8000"
+        },
+        {
+          "desdeHoras": 12,
+          "monto": "11500"
+        },
+        {
+          "desdeHoras": 16,
+          "monto": "20000"
+        }
+      ]
+    },
+    {
+      "mes": "2026-09",
+      "fuente": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/425000-429999/429627/res6-2.pdf",
+      "categorias": {
+        "supervisor": {
+          "conRetiro": {
+            "hora": "4645.33",
+            "mes": "579493.14"
+          },
+          "sinRetiro": {
+            "hora": "5049.58",
+            "mes": "640641.55"
+          }
+        },
+        "especificas": {
+          "conRetiro": {
+            "hora": "4422.54",
+            "mes": "541402.49"
+          },
+          "sinRetiro": {
+            "hora": "4809.80",
+            "mes": "597854.36"
+          }
+        },
+        "caseros": {
+          "sinRetiro": {
+            "hora": "4185.94",
+            "mes": "529261.78"
+          }
+        },
+        "cuidado": {
+          "conRetiro": {
+            "hora": "4185.94",
+            "mes": "529261.78"
+          },
+          "sinRetiro": {
+            "hora": "4641.90",
+            "mes": "584936.09"
+          }
+        },
+        "generales": {
+          "conRetiro": {
+            "hora": "3914.64",
+            "mes": "480247.85"
+          },
+          "sinRetiro": {
+            "hora": "4185.94",
+            "mes": "529261.78"
+          }
+        }
+      }
+    },
+    {
+      "mes": "2026-10",
+      "fuente": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/425000-429999/429627/res6-3.pdf",
+      "categorias": {
+        "supervisor": {
+          "conRetiro": {
+            "hora": "4805.82",
+            "mes": "599514.52"
+          },
+          "sinRetiro": {
+            "hora": "5215.59",
+            "mes": "661702.46"
+          }
+        },
+        "especificas": {
+          "conRetiro": {
+            "hora": "4580.80",
+            "mes": "560776.33"
+          },
+          "sinRetiro": {
+            "hora": "4973.38",
+            "mes": "618187.89"
+          }
+        },
+        "caseros": {
+          "sinRetiro": {
+            "hora": "4337.53",
+            "mes": "548429.23"
+          }
+        },
+        "cuidado": {
+          "conRetiro": {
+            "hora": "4337.53",
+            "mes": "548429.23"
+          },
+          "sinRetiro": {
+            "hora": "4801.52",
+            "mes": "605050.00"
+          }
+        },
+        "generales": {
+          "conRetiro": {
+            "hora": "4064.08",
+            "mes": "498582.06"
+          },
+          "sinRetiro": {
+            "hora": "4337.53",
+            "mes": "548429.23"
+          }
+        }
+      }
+    },
+    {
+      "mes": "2026-11",
+      "fuente": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/425000-429999/429627/res7-1.pdf",
+      "categorias": {
+        "supervisor": {
+          "conRetiro": {
+            "hora": "4923.44",
+            "mes": "614186.76"
+          },
+          "sinRetiro": {
+            "hora": "5339.08",
+            "mes": "677369.70"
+          }
+        },
+        "especificas": {
+          "conRetiro": {
+            "hora": "4695.59",
+            "mes": "574828.75"
+          },
+          "sinRetiro": {
+            "hora": "5093.82",
+            "mes": "633158.89"
+          }
+        },
+        "caseros": {
+          "sinRetiro": {
+            "hora": "4447.11",
+            "mes": "562284.09"
+          }
+        },
+        "cuidado": {
+          "conRetiro": {
+            "hora": "4447.11",
+            "mes": "562284.09"
+          },
+          "sinRetiro": {
+            "hora": "4918.66",
+            "mes": "619810.80"
+          }
+        },
+        "generales": {
+          "conRetiro": {
+            "hora": "4170.52",
+            "mes": "511639.37"
+          },
+          "sinRetiro": {
+            "hora": "4447.11",
+            "mes": "562284.09"
+          }
+        }
+      }
+    },
+    {
+      "mes": "2026-12",
+      "fuente": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/425000-429999/429627/res7-2.pdf",
+      "categorias": {
+        "supervisor": {
+          "conRetiro": {
+            "hora": "5002.21",
+            "mes": "624013.75"
+          },
+          "sinRetiro": {
+            "hora": "5424.50",
+            "mes": "688207.61"
+          }
+        },
+        "especificas": {
+          "conRetiro": {
+            "hora": "4770.72",
+            "mes": "584026.01"
+          },
+          "sinRetiro": {
+            "hora": "5175.33",
+            "mes": "643289.43"
+          }
+        },
+        "caseros": {
+          "sinRetiro": {
+            "hora": "4518.27",
+            "mes": "571280.64"
+          }
+        },
+        "cuidado": {
+          "conRetiro": {
+            "hora": "4518.27",
+            "mes": "571280.64"
+          },
+          "sinRetiro": {
+            "hora": "4997.36",
+            "mes": "629727.77"
+          }
+        },
+        "generales": {
+          "conRetiro": {
+            "hora": "4237.25",
+            "mes": "519825.60"
+          },
+          "sinRetiro": {
+            "hora": "4518.27",
+            "mes": "571280.64"
+          }
+        }
+      }
+    }
+  ]
+}
